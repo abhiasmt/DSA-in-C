@@ -8,7 +8,7 @@ int main() {
 
     int ar[sz];
     for (int i = 0; i < sz; i++) {
-        printf("Enter the sorted     element %d: ", i + 1);
+        printf("Enter the sorted element %d: ", i + 1);
         scanf("%d", &ar[i]);
     }
 
@@ -18,9 +18,10 @@ int main() {
 
     first = 0;
     last = sz - 1;
-    mid = (first + last) / 2;
+    //mid = (first + last) / 2;
 
     while (first <=last) {
+        mid = (first + last) / 2;
         if (ar[mid]< ser) {
             first = mid + 1;
         } else if (ar[mid] == ser) {
@@ -29,7 +30,7 @@ int main() {
         } else {
             last = mid - 1;
         }
-        mid = (first + last) / 2;
+       // mid = (first + last) / 2;
     }
     if (first > last) {
         printf("Element not found in the array\n");
